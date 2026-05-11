@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Lets Go Far - Escola de idiomas em Guarulhos/SP. Cursos de inglês, espanhol e preparatórios para intercâmbio. CNPJ 53.654.906/0001-96." />
+<title>Lets Go Far - Escola de Idiomas | Guarulhos/SP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;color:#1a1a1a;line-height:1.6;background:#fff}
+  .container{max-width:1180px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);z-index:100;border-bottom:1px solid #eee}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+  .logo{font-weight:800;font-size:22px;color:#0a2540;letter-spacing:-.5px}
+  .logo span{color:#ff6b35}
+  .nav-links{display:flex;gap:32px;list-style:none}
+  .nav-links a{color:#525252;text-decoration:none;font-weight:500;font-size:15px;transition:color .2s}
+  .nav-links a:hover{color:#ff6b35}
+  .cta{background:#ff6b35;color:#fff;padding:10px 22px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px;transition:all .2s;display:inline-block}
+  .cta:hover{background:#e85a24;transform:translateY(-1px)}
+  .hero{padding:80px 0 100px;background:linear-gradient(135deg,#f8fafc 0%,#fff 100%)}
+  .hero-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}
+  .hero h1{font-size:54px;line-height:1.1;font-weight:800;color:#0a2540;letter-spacing:-1.5px;margin-bottom:24px}
+  .hero h1 span{color:#ff6b35}
+  .hero p{font-size:19px;color:#525252;margin-bottom:32px;max-width:520px}
+  .hero-buttons{display:flex;gap:16px;flex-wrap:wrap}
+  .btn-secondary{background:#fff;color:#0a2540;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;border:2px solid #e5e7eb;transition:all .2s}
+  .btn-secondary:hover{border-color:#0a2540}
+  .btn-primary{background:#ff6b35;color:#fff;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;transition:all .2s}
+  .btn-primary:hover{background:#e85a24;transform:translateY(-1px)}
+  .hero-visual{background:linear-gradient(135deg,#ff6b35 0%,#0a2540 100%);border-radius:20px;height:400px;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;padding:40px;box-shadow:0 30px 60px rgba(10,37,64,.15)}
+  .hero-visual-text{font-size:48px;font-weight:800;letter-spacing:-1px}
+  .hero-visual-text small{display:block;font-size:18px;font-weight:500;opacity:.9;margin-top:12px;letter-spacing:0}
+  section{padding:80px 0}
+  .section-header{text-align:center;margin-bottom:60px}
+  .section-header h2{font-size:40px;font-weight:800;color:#0a2540;letter-spacing:-1px;margin-bottom:16px}
+  .section-header p{font-size:18px;color:#737373;max-width:600px;margin:0 auto}
+  .cursos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+  .curso-card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:32px;transition:all .3s}
+  .curso-card:hover{border-color:#ff6b35;transform:translateY(-4px);box-shadow:0 20px 40px rgba(0,0,0,.06)}
+  .curso-icon{width:56px;height:56px;background:linear-gradient(135deg,#ff6b35,#ffa07a);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:20px;color:#fff;font-weight:700}
+  .curso-card h3{font-size:20px;font-weight:700;color:#0a2540;margin-bottom:10px}
+  .curso-card p{color:#737373;font-size:15px}
+  .sobre{background:#0a2540;color:#fff}
+  .sobre h2{color:#fff}
+  .sobre-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+  .sobre h2{font-size:40px;font-weight:800;letter-spacing:-1px;margin-bottom:24px;text-align:left}
+  .sobre p{font-size:17px;color:#cbd5e1;margin-bottom:20px}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:32px;margin-top:40px}
+  .stat-card{background:rgba(255,255,255,.08);border-radius:12px;padding:24px;border:1px solid rgba(255,255,255,.1)}
+  .stat-num{font-size:36px;font-weight:800;color:#ff6b35;line-height:1}
+  .stat-label{color:#cbd5e1;font-size:14px;margin-top:8px}
+  .contato{background:#f8fafc}
+  .contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+  .info-item{display:flex;gap:16px;margin-bottom:28px}
+  .info-icon{width:44px;height:44px;background:#ff6b35;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff;flex-shrink:0;font-size:20px}
+  .info-item h4{font-weight:700;color:#0a2540;margin-bottom:4px;font-size:15px}
+  .info-item p{color:#525252;font-size:15px}
+  .info-item a{color:#525252;text-decoration:none}
+  .info-item a:hover{color:#ff6b35}
+  .map-card{background:#fff;border-radius:16px;padding:32px;border:1px solid #e5e7eb}
+  .map-card h3{color:#0a2540;font-weight:700;margin-bottom:16px;font-size:18px}
+  .map-card p{color:#525252;font-size:15px;line-height:1.7}
+  footer{background:#0a2540;color:#cbd5e1;padding:60px 0 30px}
+  .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;margin-bottom:40px}
+  .footer-logo{font-weight:800;font-size:24px;color:#fff;margin-bottom:16px}
+  .footer-logo span{color:#ff6b35}
+  .footer-about{color:#94a3b8;font-size:14px;line-height:1.7;max-width:340px}
+  .footer h5{color:#fff;font-weight:700;margin-bottom:16px;font-size:15px}
+  .footer ul{list-style:none}
+  .footer ul li{margin-bottom:10px}
+  .footer ul a{color:#94a3b8;text-decoration:none;font-size:14px;transition:color .2s}
+  .footer ul a:hover{color:#ff6b35}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;text-align:center;color:#64748b;font-size:13px;line-height:1.7}
+  .footer-bottom strong{color:#cbd5e1}
+  @media(max-width:900px){
+    .nav-links{display:none}
+    .hero{padding:50px 0 70px}
+    .hero-grid,.sobre-grid,.contato-grid,.footer-grid{grid-template-columns:1fr;gap:40px}
+    .hero h1{font-size:36px}
+    .section-header h2,.sobre h2{font-size:30px}
+    .hero-visual{height:280px}
+    .hero-visual-text{font-size:32px}
+    section{padding:60px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav class="nav">
+      <div class="logo">Lets Go <span>Far</span></div>
+      <ul class="nav-links">
+        <li><a href="#cursos">Cursos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <a href="#contato" class="cta">Fale conosco</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <h1>Aprenda um novo idioma. <span>Mude sua vida.</span></h1>
+        <p>Escola de idiomas em Guarulhos com metodologia focada em conversação. Cursos de inglês, espanhol e preparatórios para intercâmbio com professores qualificados.</p>
+        <div class="hero-buttons">
+          <a href="#cursos" class="btn-primary">Ver cursos</a>
+          <a href="#contato" class="btn-secondary">Agendar aula gratuita</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-visual-text">
+          Lets Go Far
+          <small>Sua jornada bilíngue começa aqui</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cursos">
+  <div class="container">
+    <div class="section-header">
+      <h2>Nossos cursos</h2>
+      <p>Programas estruturados para todos os níveis, do iniciante ao avançado, com foco em fluência real.</p>
+    </div>
+    <div class="cursos-grid">
+      <div class="curso-card">
+        <div class="curso-icon">EN</div>
+        <h3>Inglês</h3>
+        <p>Do básico ao avançado, com aulas dinâmicas e ênfase em conversação. Preparação para Cambridge, TOEFL e IELTS.</p>
+      </div>
+      <div class="curso-card">
+        <div class="curso-icon">ES</div>
+        <h3>Espanhol</h3>
+        <p>Aprenda o segundo idioma mais falado do mundo com professores nativos e materiais atualizados.</p>
+      </div>
+      <div class="curso-card">
+        <div class="curso-icon">✈</div>
+        <h3>Intercâmbio</h3>
+        <p>Preparatórios completos para quem vai estudar ou trabalhar fora. Orientação cultural e prática.</p>
+      </div>
+      <div class="curso-card">
+        <div class="curso-icon">💼</div>
+        <h3>Business English</h3>
+        <p>Inglês corporativo focado em reuniões, apresentações, e-mails e negociações em ambientes profissionais.</p>
+      </div>
+      <div class="curso-card">
+        <div class="curso-icon">👶</div>
+        <h3>Kids & Teens</h3>
+        <p>Cursos especialmente desenhados para crianças e adolescentes, com metodologia lúdica e engajadora.</p>
+      </div>
+      <div class="curso-card">
+        <div class="curso-icon">1:1</div>
+        <h3>Aulas particulares</h3>
+        <p>Aulas individuais com plano de estudo personalizado para suas necessidades e ritmo de aprendizado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="container">
+    <div class="sobre-grid">
+      <div>
+        <h2>Sobre a Lets Go Far</h2>
+        <p>Somos uma escola de idiomas dedicada a transformar vidas através do aprendizado de novas línguas. Localizada em Guarulhos/SP, atendemos alunos de todas as idades com uma metodologia comprovada.</p>
+        <p>Nossa missão é tornar o aprendizado acessível, prático e prazeroso — formando alunos prontos para se comunicar com o mundo.</p>
+      </div>
+      <div>
+        <div class="stats">
+          <div class="stat-card">
+            <div class="stat-num">+500</div>
+            <div class="stat-label">Alunos formados</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">6</div>
+            <div class="stat-label">Programas disponíveis</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">100%</div>
+            <div class="stat-label">Foco em conversação</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">24/7</div>
+            <div class="stat-label">Suporte ao aluno</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="container">
+    <div class="section-header">
+      <h2>Fale com a gente</h2>
+      <p>Pronto para começar? Entre em contato e agende uma aula experimental gratuita.</p>
+    </div>
+    <div class="contato-grid">
+      <div>
+        <div class="info-item">
+          <div class="info-icon">📞</div>
+          <div>
+            <h4>Telefone / WhatsApp</h4>
+            <p><a href="tel:+5511997773116">(11) 99777-3116</a></p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">✉</div>
+          <div>
+            <h4>E-mail</h4>
+            <p><a href="mailto:contato@letsgofaridiomas.com">contato@letsgofaridiomas.com</a></p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📍</div>
+          <div>
+            <h4>Endereço</h4>
+            <p>Rua Ipacaeta, 159 - Sala 04B<br />Jardim Presidente Dutra<br />Guarulhos/SP - CEP 07171-150</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">🕐</div>
+          <div>
+            <h4>Horário de atendimento</h4>
+            <p>Segunda a sexta: 8h às 21h<br />Sábado: 8h às 14h</p>
+          </div>
+        </div>
+      </div>
+      <div class="map-card">
+        <h3>Dados da empresa</h3>
+        <p>
+          <strong>Razão Social:</strong> Lets Go Far Consultoria e Soluções LTDA<br />
+          <strong>Nome Fantasia:</strong> Lets Go Far<br />
+          <strong>CNPJ:</strong> 53.654.906/0001-96<br />
+          <strong>Atividade Principal:</strong> Ensino de idiomas (CNAE 85.93-7-00)<br />
+          <strong>Porte:</strong> EPP (Empresa de Pequeno Porte)<br />
+          <strong>Data de abertura:</strong> 25/01/2024<br />
+          <strong>Endereço:</strong> Rua Ipacaeta, 159, Sala 04B - Jardim Presidente Dutra, Guarulhos/SP, CEP 07171-150
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Lets Go <span>Far</span></div>
+        <p class="footer-about">Escola de idiomas em Guarulhos/SP. Cursos de inglês, espanhol e preparatórios para intercâmbio com metodologia focada em conversação real.</p>
+      </div>
+      <div>
+        <h5>Navegação</h5>
+        <ul>
+          <li><a href="#cursos">Cursos</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="privacidade.html">Política de Privacidade</a></li>
+          <li><a href="termos.html">Termos de Uso</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <strong>Lets Go Far Consultoria e Soluções LTDA</strong> · CNPJ 53.654.906/0001-96<br />
+      Rua Ipacaeta, 159, Sala 04B - Jardim Presidente Dutra, Guarulhos/SP - CEP 07171-150<br />
+      © 2026 Lets Go Far. Todos os direitos reservados.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
